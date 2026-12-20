@@ -1,8 +1,8 @@
 # -------------- Build-time variables --------------
 ARG NEXTCLOUD_VERSION=35.0.2
-ARG PHP_IMAGE=docker.io/library/php:8.5-fpm-alpine3.24
-ARG ALPINE_IMAGE=docker.io/library/alpine:3.24
-ARG NGINX_IMAGE=docker.io/library/nginx:1.30-alpine3.24
+ARG PHP_IMAGE=docker.io/library/php:8.5-fpm-alpine3.24@sha256:b572e5f3b5aed06301919cdff705f1ce8e26a2f80cba4ae2533b9a81829cfdd0
+ARG ALPINE_IMAGE=docker.io/library/alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+ARG NGINX_IMAGE=docker.io/library/nginx:1.30-alpine3.24@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
 
 ARG HARDENED_MALLOC_VERSION=14
 ARG SNUFFLEUPAGUS_VERSION=0.14.0
